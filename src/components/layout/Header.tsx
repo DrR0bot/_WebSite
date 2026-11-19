@@ -307,10 +307,10 @@ const insightsItems = [
     description: 'Monthly updates and industry insights',
   },
   {
-    name: 'White Papers',
-    href: '/insights/white-papers',
+    name: 'Resources',
+    href: '/insights/resources',
     icon: FileText,
-    description: 'Technical deep dives and research',
+    description: 'White papers, investor materials and technical documents',
   },
 ]
 

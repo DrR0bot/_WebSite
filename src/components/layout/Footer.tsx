@@ -44,11 +44,11 @@ const footerSections = [
     ],
   },
   {
-    title: 'Resources',
+    title: 'Insights',
     links: [
       { name: 'News & Blog', href: '/insights/news' },
       { name: 'Newsletter', href: '/insights/newsletter' },
-      { name: 'White Papers', href: '/insights/white-papers' },
+      { name: 'Resources', href: '/insights/resources' },
     ],
   },
 ]

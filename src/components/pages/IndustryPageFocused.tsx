@@ -258,10 +258,7 @@ export const IndustryPageFocused: React.FC<IndustryPageProps & { children?: Reac
                         size="lg"
                         variant="outline"
                         className="border-hyve-accent text-hyve-text hover:bg-hyve-accent/10"
-                        onClick={() => {
-                          // Navigate to insights/white-papers when available
-                          navigate('/insights/white-papers')
-                        }}
+                        onClick={() => navigate('/insights/resources')}
                       >
                         <Download className="mr-2 h-4 w-4" />
                         Whitepaper

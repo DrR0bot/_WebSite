@@ -98,7 +98,7 @@ const PRERENDER_ROUTES = [
   '/industries/robotics',
   '/insights/news',
   '/insights/newsletter',
-  '/insights/white-papers',
+  '/insights/resources',
   '/insights/newsletter/aerodynamic-innovation-2024',
   '/insights/newsletter/sensor-technology-trends',
 ]

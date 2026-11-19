@@ -385,11 +385,8 @@ const ResourceCard: React.FC<{
   const isConfidential = resource.access === 'confidential'
 
   return (
-    <motion.div
-      variants={itemVariants}
-      className={cn('group', resource.featured && 'lg:col-span-2')}
-    >
-      <Card className="h-full bg-white/80 backdrop-blur-sm border border-hyve-content hover:border-hyve-accent transition-all duration-300 hover:shadow-hyve-lg">
+    <motion.div variants={itemVariants} className="group">
+      <Card className="h-full flex flex-col bg-white/80 backdrop-blur-sm border border-hyve-content hover:border-hyve-accent transition-all duration-300 hover:shadow-hyve-lg">
         <CardHeader className="pb-4">
           <div className="flex items-center justify-between mb-3">
             <Badge
@@ -416,13 +413,13 @@ const ResourceCard: React.FC<{
           <div className="flex items-center gap-4 text-sm text-hyve-text/70 mt-2">
             <div className="flex items-center gap-1">
               <FileText className="h-4 w-4" />
-              PDF &middot; {resource.fileSize}
+              PDF{resource.fileSize && <> &middot; {resource.fileSize}</>}
             </div>
             <span>{formattedDate}</span>
           </div>
         </CardHeader>
-        <CardContent className="pt-0">
-          <CardDescription className="text-hyve-text/80 leading-relaxed mb-6 font-body">
+        <CardContent className="pt-0 flex flex-col flex-1">
+          <CardDescription className="flex-1 text-hyve-text/80 leading-relaxed mb-6 font-body">
             {resource.description}
           </CardDescription>
           <div className="flex items-center gap-2">
@@ -578,7 +575,7 @@ export const ResourcesPage = () => {
               variants={containerVariants}
               initial="hidden"
               animate="visible"
-              className="grid gap-6 md:gap-8 lg:grid-cols-2 xl:grid-cols-3"
+              className="grid gap-6 md:gap-8 md:grid-cols-2"
             >
               {visibleResources.map(resource => (
                 <ResourceCard key={resource.id} resource={resource} onRequest={handleRequest} />

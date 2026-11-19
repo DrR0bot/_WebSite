@@ -114,7 +114,7 @@ This is the company's long-term strategic thesis. Hyve's current commercial depl
 ## Insights and publications
 
 - [News and announcements](https://www.hyvedynamics.com/insights/news): Company news, wind-tunnel campaigns, partnership announcements, and industry commentary.
-- [White papers](https://www.hyvedynamics.com/insights/white-papers): Technical papers on flexible sensor arrays, calibration methodology, and test instrumentation.
+- [Resources](https://www.hyvedynamics.com/insights/resources): White papers, investor materials, and technical documents on flexible sensor arrays, calibration methodology, and test instrumentation. Downloads require a short contact form; confidential investor materials are delivered by email.
 - [Newsletter archive](https://www.hyvedynamics.com/insights/newsletter): Periodic updates on technology, deployments, and industry trends.
 
 ## Company history

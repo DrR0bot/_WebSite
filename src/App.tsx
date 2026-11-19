@@ -1,6 +1,6 @@
 // src/App.tsx - Hyve Dynamics with Header and Navigation
 import { lazy, Suspense } from 'react'
-import { BrowserRouter as Router, Routes, Route, Outlet } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route, Outlet, Navigate } from 'react-router-dom'
 
 import { SEO } from '@/components/common/SEO'
 import { SpeedInsightsRoute } from '@/components/common/SpeedInsightsRoute'
@@ -27,7 +27,7 @@ const NewsPage = lazy(() => import('@/pages/NewsPage').then(m => ({ default: m.N
 const AerodynamicInnovation2024 = lazy(() => import('@/pages/newsletters/AerodynamicInnovation2024').then(m => ({ default: m.AerodynamicInnovation2024 })))
 const SensorTechnologyTrends = lazy(() => import('@/pages/newsletters/SensorTechnologyTrends').then(m => ({ default: m.SensorTechnologyTrends })))
 const InvestorUpdateQ32025 = lazy(() => import('@/pages/newsletters/InvestorUpdateQ32025').then(m => ({ default: m.InvestorUpdateQ32025 })))
-const WhitePapersPage = lazy(() => import('@/pages/WhitePapersPage').then(m => ({ default: m.WhitePapersPage })))
+const ResourcesPage = lazy(() => import('@/pages/ResourcesPage').then(m => ({ default: m.ResourcesPage })))
 
 // Pitch deck is dev-only: in production builds (`import.meta.env.DEV === false`)
 // the dynamic import is dead-code-eliminated by Rollup, so deck source code is
@@ -213,7 +213,7 @@ const PUBLIC_ROUTES = [
   '/industries/robotics',
   '/insights/news',
   '/insights/newsletter',
-  '/insights/white-papers',
+  '/insights/resources',
   '/insights/newsletter/aerodynamic-innovation-2024',
   '/insights/newsletter/sensor-technology-trends',
   '/investor/updates/q3-2025',
@@ -260,7 +260,8 @@ function App() {
               {/* Insights Routes */}
               <Route path="/insights/news" element={<NewsPage />} />
               <Route path="/insights/newsletter" element={<NewsletterPage />} />
-              <Route path="/insights/white-papers" element={<WhitePapersPage />} />
+              <Route path="/insights/resources" element={<ResourcesPage />} />
+              <Route path="/insights/white-papers" element={<Navigate to="/insights/resources" replace />} />
               <Route path="/insights/newsletter/aerodynamic-innovation-2024" element={<AerodynamicInnovation2024 />} />
               <Route path="/insights/newsletter/sensor-technology-trends" element={<SensorTechnologyTrends />} />
 
