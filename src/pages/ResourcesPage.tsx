@@ -138,7 +138,7 @@ const RequestDialog: React.FC<{
         link.click()
         document.body.removeChild(link)
 
-        toast.success('Download starting...', {
+        toast.success('Download starting…', {
           description: 'Your document download should begin shortly.',
           duration: 5000,
         })
@@ -164,7 +164,7 @@ const RequestDialog: React.FC<{
         {sentTo ? (
           <>
             <DialogHeader>
-              <DialogTitle className="text-2xl font-body font-light text-hyve-header flex items-center gap-2">
+              <DialogTitle className="text-2xl font-body font-normal text-hyve-header flex items-center gap-2">
                 <CheckCircle2 className="h-6 w-6 text-hyve-interactive" />
                 Check your inbox
               </DialogTitle>
@@ -188,7 +188,7 @@ const RequestDialog: React.FC<{
         ) : (
           <>
             <DialogHeader>
-              <DialogTitle className="text-2xl font-body font-light text-hyve-header">
+              <DialogTitle className="text-2xl font-body font-normal text-hyve-header">
                 {isConfidential ? 'Request Document' : 'Download Document'}
               </DialogTitle>
               <DialogDescription
@@ -282,7 +282,7 @@ const RequestDialog: React.FC<{
                   htmlFor="rq-visitor-type"
                   className="text-sm font-body font-medium text-hyve-text"
                 >
-                  I am a...
+                  I am a…
                 </Label>
                 <select
                   id="rq-visitor-type"
@@ -350,8 +350,8 @@ const RequestDialog: React.FC<{
                 >
                   {isSubmitting ? (
                     <span className="flex items-center gap-2">
-                      <Loader2 className="h-4 w-4 animate-spin" />
-                      Processing...
+                      <Loader2 className="h-4 w-4 motion-safe:animate-spin" />
+                      Processing…
                     </span>
                   ) : isConfidential ? (
                     <span className="flex items-center gap-2">
@@ -386,7 +386,7 @@ const ResourceCard: React.FC<{
 
   return (
     <motion.div variants={itemVariants} className="group">
-      <Card className="h-full flex flex-col bg-white/80 backdrop-blur-sm border border-hyve-content hover:border-hyve-accent transition-all duration-300 hover:shadow-hyve-lg">
+      <Card className="h-full flex flex-col bg-white border border-hyve-content hover:border-hyve-accent transition-[border-color,box-shadow] duration-300 hover:shadow-hyve-lg">
         <CardHeader className="pb-4">
           <div className="flex items-center justify-between mb-3">
             <Badge
@@ -403,18 +403,19 @@ const ResourceCard: React.FC<{
                 </Badge>
               )}
               {resource.featured && (
-                <Badge className="bg-hyve-interactive text-white">Featured</Badge>
+                <Badge className="bg-hyve-text text-white hover:bg-hyve-text">Featured</Badge>
               )}
             </div>
           </div>
           <CardTitle className="text-xl md:text-2xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive transition-colors">
             {resource.title}
           </CardTitle>
-          <div className="flex items-center gap-4 text-sm text-hyve-text/70 mt-2">
-            <div className="flex items-center gap-1">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-hyve-text/70 mt-2">
+            <span className="flex items-center gap-1">
               <FileText className="h-4 w-4" />
-              PDF{resource.fileSize && <> &middot; {resource.fileSize}</>}
-            </div>
+              PDF
+            </span>
+            {resource.fileSize && <span>{resource.fileSize}</span>}
             <span>{formattedDate}</span>
           </div>
         </CardHeader>
@@ -422,10 +423,10 @@ const ResourceCard: React.FC<{
           <CardDescription className="flex-1 text-hyve-text/80 leading-relaxed mb-6 font-body">
             {resource.description}
           </CardDescription>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <Button
               variant="outline"
-              className="flex-1 border-hyve-accent text-hyve-text hover:bg-hyve-interactive hover:text-white transition-all duration-200 group-hover:border-hyve-interactive group-hover:text-hyve-interactive"
+              className="grow basis-48 h-11 border-hyve-accent text-hyve-text hover:bg-hyve-interactive hover:text-white active:bg-hyve-interactive-dark transition-colors duration-200 group-hover:border-hyve-interactive group-hover:text-hyve-interactive"
               onClick={() => onRequest(resource)}
             >
               {isConfidential ? (
@@ -487,13 +488,13 @@ export const ResourcesPage = () => {
 
       <div className="min-h-screen bg-hyve-background">
         {/* Header Section */}
-        <section className="relative py-16 lg:py-20 pointer-events-auto">
+        <section className="relative pt-12 pb-8 lg:pt-16 lg:pb-10 pointer-events-auto">
           <div className="hyve-container">
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              className="mb-8"
+              className="mb-6"
             >
               <Link
                 to="/"
@@ -510,12 +511,6 @@ export const ResourcesPage = () => {
               animate="visible"
               className="text-center"
             >
-              <motion.div variants={itemVariants} className="mb-6">
-                <Badge variant="secondary" className="px-4 py-1 text-sm font-medium">
-                  TECHNICAL &amp; INVESTOR RESOURCES
-                </Badge>
-              </motion.div>
-
               <motion.h1
                 variants={itemVariants}
                 className="text-4xl md:text-5xl lg:text-6xl font-bold text-hyve-header mb-4 font-heading"
@@ -525,7 +520,7 @@ export const ResourcesPage = () => {
 
               <motion.p
                 variants={itemVariants}
-                className="text-xl md:text-2xl text-hyve-text font-light mb-6 max-w-3xl mx-auto"
+                className="text-xl md:text-2xl text-hyve-text mb-4 max-w-3xl mx-auto"
               >
                 White Papers, Investor Materials &amp; Technical Documents
               </motion.p>
@@ -542,11 +537,11 @@ export const ResourcesPage = () => {
         </section>
 
         {/* Resources Grid */}
-        <section className="relative py-16 lg:py-20 pointer-events-auto">
+        <section className="relative pb-16 lg:pb-20 pointer-events-auto">
           <div className="hyve-container">
             {availableCategories.length > 1 && (
               <div
-                className="flex flex-wrap justify-center gap-2 mb-10"
+                className="flex flex-wrap justify-center gap-2 mb-8"
                 role="group"
                 aria-label="Filter resources by category"
               >
@@ -558,7 +553,7 @@ export const ResourcesPage = () => {
                     aria-pressed={activeCategory === category}
                     onClick={() => setActiveCategory(category)}
                     className={cn(
-                      'rounded-full font-body border-hyve-content',
+                      'h-11 px-5 rounded-full font-body border-hyve-content',
                       activeCategory === category
                         ? 'bg-hyve-text text-white hover:bg-hyve-text-dark hover:text-white'
                         : 'text-hyve-text hover:bg-hyve-content'
