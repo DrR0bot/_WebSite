@@ -55,6 +55,12 @@ docs/
 # Keep this directory for a separate private Git repo; do not publish with the website.
 deck_private_7pc/
 
+# Hallmark design skill, its brand lock and audit output (kept local)
+.agents/
+.hallmark/
+skills-lock.json
+DESIGN.md
+
 # Puppeteer's downloaded Chrome (used by scripts/prerender.js).
 # Re-fetched on demand by `puppeteer browsers install chrome`.
 .cache/
