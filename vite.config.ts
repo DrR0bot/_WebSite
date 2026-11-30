@@ -43,8 +43,8 @@ const getSecurityHeaders = (isProduction = false) => ({
     isProduction
       ? "script-src 'self'"
       : "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
-    "style-src 'self' 'unsafe-inline' fonts.googleapis.com",
-    "font-src 'self' fonts.gstatic.com data:",
+    "style-src 'self' 'unsafe-inline'",
+    "font-src 'self' data:",
     "img-src 'self' data: blob: https:",
     "connect-src 'self' https://api.hyvedynamics.com",
     "media-src 'self' blob:",
@@ -86,6 +86,9 @@ export default defineConfig({
     headers: getSecurityHeaders(true), // Production-like headers for preview
   },
   build: {
+    // Never embed font files in the stylesheet. The stylesheet blocks the
+    // first paint, and most font subsets are never needed by a given visitor.
+    assetsInlineLimit: filePath => (/\.woff2?$/.test(filePath) ? false : undefined),
     // Optimize build
     rollupOptions: {
       output: {
@@ -96,7 +99,10 @@ manualChunks: {
             '@radix-ui/react-dialog',
             '@radix-ui/react-navigation-menu',
           ],
-          'three-vendor': ['three'],
+          // src/lib/three.ts is the on-demand entry point to three.js. It must
+          // stay in this chunk: left to the default it is merged into the main
+          // bundle, which then loads three.js up front again.
+          'three-vendor': ['three', './src/lib/three.ts'],
           'swiper-vendor': ['swiper'],
         },
       },

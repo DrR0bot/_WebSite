@@ -1,5 +1,7 @@
 import React, { useEffect, useRef } from 'react'
-import * as THREE from 'three'
+// Types only: the three.js runtime is fetched on demand inside the effect so
+// it is not part of the initial page download.
+import type * as THREE from 'three'
 
 interface CustomMeshBackgroundProps {
   enabled?: boolean
@@ -74,11 +76,27 @@ export const CustomMeshBackground = ({
   useEffect(() => {
     if (!enabled || !mountRef.current) return
 
+    // The build-time prerender (scripts/prerender.js) only needs the CSS
+    // gradient: a WebGL canvas cannot be captured into static HTML anyway.
+    if ((window as { __PRERENDER__?: boolean }).__PRERENDER__) return
+
     // Defer the WebGL setup until the browser is idle so hydration, fonts and
     // the first user interaction are not blocked by geometry building and
     // shader compilation. The CSS gradient on the mount node covers the gap.
+    // three.js itself is fetched at that point too, so it never competes with
+    // the first paint.
     let cancelled = false
     let teardown: (() => void) | null = null
+
+    const loadAndSetup = () => {
+      import('@/lib/three')
+        .then(module => {
+          if (!cancelled) teardown = setupScene(module)
+        })
+        .catch(error => {
+          console.warn('CustomMeshBackground: 3D background unavailable, skipping', error)
+        })
+    }
 
     type IdleWindow = Window & {
       requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number
@@ -87,15 +105,8 @@ export const CustomMeshBackground = ({
     const idleWindow = window as IdleWindow
     const idleId =
       typeof idleWindow.requestIdleCallback === 'function'
-        ? idleWindow.requestIdleCallback(
-            () => {
-              if (!cancelled) teardown = setupScene()
-            },
-            { timeout: 1200 }
-          )
-        : window.setTimeout(() => {
-            if (!cancelled) teardown = setupScene()
-          }, 300)
+        ? idleWindow.requestIdleCallback(loadAndSetup, { timeout: 1200 })
+        : window.setTimeout(loadAndSetup, 300)
 
     return () => {
       cancelled = true
@@ -107,7 +118,7 @@ export const CustomMeshBackground = ({
       teardown?.()
     }
 
-    function setupScene(): (() => void) | null {
+    function setupScene(THREE: typeof import('@/lib/three')): (() => void) | null {
       if (!mountRef.current) return null
 
       // Capture the current ref value for cleanup
@@ -139,10 +150,17 @@ export const CustomMeshBackground = ({
 
       const camera = new THREE.PerspectiveCamera(60, containerWidth / containerHeight, 0.1, 100)
 
-      const renderer = new THREE.WebGLRenderer({
-        alpha: true,
-        antialias: true,
-      })
+      let renderer: THREE.WebGLRenderer
+      try {
+        renderer = new THREE.WebGLRenderer({
+          alpha: true,
+          antialias: true,
+        })
+      } catch (error) {
+        // WebGL can be unavailable (disabled GPU, context limit, VDI); keep the page usable.
+        console.warn('CustomMeshBackground: WebGL unavailable, skipping background', error)
+        return null
+      }
 
       renderer.outputColorSpace = THREE.LinearSRGBColorSpace
 
@@ -836,6 +854,7 @@ export const CustomMeshBackground = ({
             currentMount.removeChild(renderer.domElement)
           }
           renderer.dispose()
+          renderer.forceContextLoss()
         }
 
         // Clear scene reference

@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
-import * as THREE from 'three'
+// Types only: the three.js runtime is fetched on demand (see the loader effect
+// in the component) so it is not part of the initial page download.
+import type * as THREE from 'three'
 
 // ============================================================
 // EASY COLOR CONFIGURATION - Just paste your HEX code here!
@@ -302,6 +304,8 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
   const sensorsVisibleRef = useRef(false)
 
   const [isLoaded, setIsLoaded] = useState(false)
+  const [webglFailed, setWebglFailed] = useState(false)
+  const [three, setThree] = useState<typeof import('@/lib/three') | null>(null)
   const [hasInteracted, setHasInteracted] = useState(false)
 
   // Debug controls state - final tuned values
@@ -352,8 +356,8 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
     if (!meshRef.current || !cameraRef.current || !materialRef.current || !containerRef.current)
       return
 
-    const tempVec = new THREE.Vector3()
     const mesh = meshRef.current
+    const tempVec = mesh.position.clone()
     const camera = cameraRef.current
     const material = materialRef.current
     const rect = containerSizeRef.current
@@ -437,21 +441,51 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
     })
   }, [calculatePressure])
 
+  // Fetch three.js after mount so it never competes with the first paint.
+  // Skipped under the build-time prerender (the marker is set by
+  // scripts/prerender.js before navigation): without three.js the main effect
+  // below does nothing, so the prerender does not snapshot ~100 invisible
+  // "0.00" sensor-value cells into the static HTML, polluting what crawlers
+  // and LLMs ingest. The container's aria-label still describes what the
+  // visualisation represents, so prerendered output remains semantic.
   useEffect(() => {
-    if (!containerRef.current || !sensorContainerRef.current) return
+    if ((window as { __PRERENDER__?: boolean }).__PRERENDER__) return
 
-    // Skip the entire Three.js + sensor-overlay setup when running under the
-    // build-time prerender. The marker is set by scripts/prerender.js before
-    // navigation. Without this guard, the prerender snapshots ~100 invisible
-    // "0.00" sensor-value cells into the static HTML, polluting what crawlers
-    // and LLMs ingest. The container's aria-label still describes what the
-    // visualisation represents, so prerendered output remains semantic.
-    if (typeof window !== 'undefined' && (window as { __PRERENDER__?: boolean }).__PRERENDER__) {
-      return
+    let cancelled = false
+    import('@/lib/three')
+      .then(module => {
+        if (!cancelled) setThree(module)
+      })
+      .catch(error => {
+        console.warn('HapticMatrixAnimation: 3D library unavailable, skipping animation', error)
+        if (!cancelled) setWebglFailed(true)
+      })
+
+    return () => {
+      cancelled = true
     }
+  }, [])
 
+  useEffect(() => {
+    if (!three || !containerRef.current || !sensorContainerRef.current) return
+
+    const THREE = three
     const container = containerRef.current
     const sensorContainer = sensorContainerRef.current
+
+    let renderer: THREE.WebGLRenderer
+    try {
+      renderer = new THREE.WebGLRenderer({
+        antialias: true,
+        alpha: true,
+        powerPreference: 'high-performance',
+      })
+    } catch (error) {
+      // WebGL can be unavailable (disabled GPU, context limit, VDI); keep the page usable.
+      console.warn('HapticMatrixAnimation: WebGL unavailable, skipping animation', error)
+      setWebglFailed(true)
+      return
+    }
 
     // Create sensor value DOM elements
     for (let row = 0; row < GRID_SIZE; row++) {
@@ -485,11 +519,6 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
     camera.lookAt(0, 0, 0)
     cameraRef.current = camera
 
-    const renderer = new THREE.WebGLRenderer({
-      antialias: true,
-      alpha: true,
-      powerPreference: 'high-performance',
-    })
     renderer.setSize(container.clientWidth, container.clientHeight)
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     renderer.setClearColor(0x000000, 0)
@@ -677,8 +706,9 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
       geometry.dispose()
       material.dispose()
       renderer.dispose()
+      renderer.forceContextLoss()
     }
-  }, [updateSensorPositions, updateSensorValues])
+  }, [three, updateSensorPositions, updateSensorValues])
 
   return (
     <div
@@ -837,7 +867,7 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
       )}
 
       {/* Loading state */}
-      {!isLoaded && (
+      {!isLoaded && !webglFailed && (
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="w-8 h-8 border-2 border-hyve-accent border-t-transparent rounded-full animate-spin" />
         </div>

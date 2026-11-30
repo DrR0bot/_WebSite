@@ -3,6 +3,19 @@ import { createRoot, hydrateRoot } from 'react-dom/client'
 import { HelmetProvider } from 'react-helmet-async'
 import { Toaster } from 'sonner'
 
+// Self-hosted fonts (same weights and subsets Google Fonts served). The
+// @font-face rules ship in the main stylesheet and the font files are served
+// from /assets, so no third-party connection is needed before text can render.
+// All 6 Poppins weights (200-700) are used across the site; JetBrains Mono is
+// used at weight 400 only.
+import '@fontsource/poppins/200.css'
+import '@fontsource/poppins/300.css'
+import '@fontsource/poppins/400.css'
+import '@fontsource/poppins/500.css'
+import '@fontsource/poppins/600.css'
+import '@fontsource/poppins/700.css'
+import '@fontsource/jetbrains-mono/400.css'
+
 import './index.css'
 import './styles/responsive-fixes.css'
 import App from './App.tsx'
@@ -10,31 +23,6 @@ import { setupAxe } from './lib/axe-setup'
 import { validateEnvironment } from './lib/env'
 import { initializeSecurity } from './lib/security-config'
 import { reportWebVitals } from './lib/web-vitals'
-
-/**
- * Inject Google Fonts stylesheet asynchronously after first paint.
- * The CSS itself is preloaded from index.html; here we just attach it
- * once the browser is idle, so it never blocks FCP/LCP. CSP-safe
- * (no inline handlers — runs from the bundled, same-origin script).
- */
-const FONTS_HREF =
-  'https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&family=JetBrains+Mono&display=swap'
-
-const loadFonts = () => {
-  if (document.querySelector(`link[rel="stylesheet"][href="${FONTS_HREF}"]`)) return
-  const link = document.createElement('link')
-  link.rel = 'stylesheet'
-  link.href = FONTS_HREF
-  document.head.appendChild(link)
-}
-
-type RIC = (cb: () => void, opts?: { timeout: number }) => number
-const ric = (window as Window & { requestIdleCallback?: RIC }).requestIdleCallback
-if (typeof ric === 'function') {
-  ric(loadFonts, { timeout: 2000 })
-} else {
-  window.setTimeout(loadFonts, 800)
-}
 
 // Validate environment variables at startup
 try {
