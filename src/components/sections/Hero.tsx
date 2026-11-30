@@ -88,7 +88,7 @@ export const Hero = () => {
                   <span className="font-medium">Real-Time</span>.
                 </span>
                 <span className="text-hyve-text">
-                  Aerodynamic and Infrastructure<span className="font-medium">Data</span>.
+                  Aerodynamic and Infrastructure <span className="font-medium">Data</span>.
                 </span>
               </motion.h1>
 
