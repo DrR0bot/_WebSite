@@ -104,7 +104,7 @@ export const Hero = () => {
               </motion.p>
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/80 max-w-lg mb-2 font-light leading-relaxed"
+                className="text-base md:text-lg text-hyve-text/90 max-w-lg mb-2 font-light leading-relaxed"
               >
                 Conformable sensing arrays delivering high-density pressure, temperature and strain
                 data in real time &mdash; the ground-truth physical-world data current and future AI
@@ -112,7 +112,7 @@ export const Hero = () => {
               </motion.p>
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/80 max-w-lg mb-10 font-light leading-relaxed"
+                className="text-base md:text-lg text-hyve-text/90 max-w-lg mb-10 font-light leading-relaxed"
               >
                 Proven in Tier 1 aerospace testing. Built for every industry where surface behaviour
                 matters.

@@ -200,7 +200,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-base font-semibold text-hyve-header font-heading">
                       Ultra-thin
                     </div>
-                    <div className="text-xs text-hyve-text/80">
+                    <div className="text-xs text-hyve-text/90">
                       Conformable form factor
                     </div>
                   </div>
@@ -208,7 +208,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-base font-semibold text-hyve-header font-heading">
                       Real-time
                     </div>
-                    <div className="text-xs text-hyve-text/80">
+                    <div className="text-xs text-hyve-text/90">
                       High-frequency streaming
                     </div>
                   </div>
@@ -216,7 +216,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-base font-semibold text-hyve-header font-heading">
                       Calibrated
                     </div>
-                    <div className="text-xs text-hyve-text/80">
+                    <div className="text-xs text-hyve-text/90">
                       Lab-grade precision
                     </div>
                   </div>
