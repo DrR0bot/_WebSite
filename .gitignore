@@ -61,6 +61,11 @@ deck_private_7pc/
 skills-lock.json
 DESIGN.md
 
+# Impeccable design skill, its agents and edit hook (kept local)
+.cursor/agents/
+.cursor/skills/
+.cursor/hooks.json
+
 # Puppeteer's downloaded Chrome (used by scripts/prerender.js).
 # Re-fetched on demand by `puppeteer browsers install chrome`.
 .cache/
