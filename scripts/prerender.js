@@ -11,6 +11,8 @@
  *   3. Writes the snapshot as `dist/<route>/index.html`, leaving the
  *      original `dist/index.html` (the SPA shell) in place as the fallback
  *      for any route NOT listed here.
+ *   4. Adds font preload tags to each snapshot's <head> (see
+ *      withFontPreloads below).
  *
  * What it does NOT do:
  *   - Rewrite asset hashes — Vite already finalised those at build time.
@@ -112,6 +114,44 @@ const ROUTE_WAIT_MS = {
   '/haptic-matrix': 6000,
 }
 const DEFAULT_WAIT_MS = 4000
+
+/**
+ * Poppins weights to load early, per route. Without a preload the browser
+ * only finds a font file after it has downloaded the stylesheet and laid out
+ * the text, so the stand-in font stays on screen a round trip longer.
+ * 500 is the navigation weight on every page; 200 is the home headline only.
+ */
+const FONT_PRELOAD_WEIGHTS = {
+  '/': [200, 500],
+}
+const DEFAULT_FONT_PRELOAD_WEIGHTS = [500]
+
+/**
+ * Add <link rel="preload"> tags for the route's fonts to the captured HTML.
+ *
+ * Existing font preloads are removed first: routes after "/" boot from the
+ * home snapshot (it replaces dist/index.html), so their captured <head>
+ * already carries the home page's tags.
+ */
+function withFontPreloads(html, route) {
+  const cleaned = html.replace(/<link rel="preload" as="font"[^>]*>\s*/g, '')
+  const assetsDir = path.join(DIST_DIR, 'assets')
+  const assets = fs.existsSync(assetsDir) ? fs.readdirSync(assetsDir) : []
+  const weights = FONT_PRELOAD_WEIGHTS[route] ?? DEFAULT_FONT_PRELOAD_WEIGHTS
+
+  const tags = weights
+    .map((weight) => assets.find((f) => f.startsWith(`poppins-latin-${weight}-normal-`) && f.endsWith('.woff2')))
+    .filter(Boolean)
+    .map((file) => `<link rel="preload" as="font" type="font/woff2" href="/assets/${file}" crossorigin="">`)
+    .join('\n    ')
+  if (!tags) return cleaned
+
+  // Ahead of the stylesheet, so the fonts are requested alongside it.
+  const stylesheetAt = cleaned.search(/<link rel="stylesheet"/)
+  const insertAt = stylesheetAt >= 0 ? stylesheetAt : cleaned.indexOf('</head>')
+  if (insertAt < 0) return cleaned
+  return `${cleaned.slice(0, insertAt)}${tags}\n    ${cleaned.slice(insertAt)}`
+}
 
 function log(msg) {
   process.stdout.write(`[prerender] ${msg}\n`)
@@ -285,7 +325,7 @@ async function snapshotRoute(browser, route) {
     // One more network-idle pass to let any deferred chunks land.
     await new Promise((r) => setTimeout(r, 250))
 
-    const html = await page.content()
+    const html = withFontPreloads(await page.content(), route)
 
     // Sanity check: refuse to overwrite if we still see only the empty shell.
     const rootMatch = html.match(/<div id="root">([\s\S]*?)<\/div>\s*<script/)

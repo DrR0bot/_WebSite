@@ -103,9 +103,9 @@ export default {
       },
       fontFamily: {
         // 🔤 HYVE DYNAMICS CUSTOM FONTS
-        'heading': ['Poppins', 'system-ui', 'sans-serif'], // Main headings, hero titles (using Poppins until custom font is available)
-        'body': ['Poppins', 'system-ui', 'sans-serif'], // Body text, descriptions
-        'sans': ['Poppins', 'system-ui', 'sans-serif'], // UI elements, navigation (using Poppins until custom font is available)
+        'heading': ['Poppins', 'Poppins Fallback', 'system-ui', 'sans-serif'], // Main headings, hero titles (using Poppins until custom font is available)
+        'body': ['Poppins', 'Poppins Fallback', 'system-ui', 'sans-serif'], // Body text, descriptions
+        'sans': ['Poppins', 'Poppins Fallback', 'system-ui', 'sans-serif'], // UI elements, navigation (using Poppins until custom font is available)
         'mono': ['JetBrains Mono', 'Consolas', 'monospace'], // Code, technical specs
       },
       fontSize: {

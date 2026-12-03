@@ -2,6 +2,72 @@
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
 
+/* Stand-in font shown until Poppins has loaded. It is Arial, resized per
+   weight so text takes the same width and line height as Poppins. Without
+   it Poppins is about 10% wider than the stand-in, so headlines gain a
+   line when it arrives and push the page down (layout shift).
+   size-adjust was measured against the site's own copy; the other three
+   values are the Poppins metrics (1.05 / 0.35 / 0.10) divided by it. */
+@font-face {
+  font-family: 'Poppins Fallback';
+  font-weight: 200;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Arimo');
+  size-adjust: 109.8%;
+  ascent-override: 95.6%;
+  descent-override: 31.9%;
+  line-gap-override: 9.1%;
+}
+
+@font-face {
+  font-family: 'Poppins Fallback';
+  font-weight: 300;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Arimo');
+  size-adjust: 111.3%;
+  ascent-override: 94.3%;
+  descent-override: 31.4%;
+  line-gap-override: 9%;
+}
+
+@font-face {
+  font-family: 'Poppins Fallback';
+  font-weight: 400;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Arimo');
+  size-adjust: 112.6%;
+  ascent-override: 93.3%;
+  descent-override: 31.1%;
+  line-gap-override: 8.9%;
+}
+
+@font-face {
+  font-family: 'Poppins Fallback';
+  font-weight: 500;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Arimo');
+  size-adjust: 114%;
+  ascent-override: 92.1%;
+  descent-override: 30.7%;
+  line-gap-override: 8.8%;
+}
+
+@font-face {
+  font-family: 'Poppins Fallback';
+  font-weight: 600;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('Arimo Bold');
+  size-adjust: 107%;
+  ascent-override: 98.1%;
+  descent-override: 32.7%;
+  line-gap-override: 9.3%;
+}
+
+@font-face {
+  font-family: 'Poppins Fallback';
+  font-weight: 700;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('Arimo Bold');
+  size-adjust: 108.3%;
+  ascent-override: 97%;
+  descent-override: 32.3%;
+  line-gap-override: 9.2%;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
