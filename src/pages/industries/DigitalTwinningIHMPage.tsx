@@ -88,7 +88,7 @@ export const DigitalTwinningIHMPage = () => {
           <h3 className="text-xl font-semibold text-hyve-header mb-4">
             The Challenge: Unscheduled Maintenance and Inspection Burden
           </h3>
-          <p className="text-sm text-hyve-text/80 mb-4">
+          <p className="text-sm text-hyve-text/80 hyve-measure mb-4">
             Across aerospace and industrial infrastructure, unplanned maintenance events create significant operational and financial impact. Current inspection approaches rely heavily on periodic checks and manual diagnostics, which can miss early-stage degradation or require unnecessary maintenance interventions.
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-4">

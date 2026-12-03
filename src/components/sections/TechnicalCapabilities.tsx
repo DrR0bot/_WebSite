@@ -303,7 +303,7 @@ export const TechnicalCapabilities = () => {
             <motion.div variants={itemVariants} className="pointer-events-auto">
               <div className="bg-gradient-to-r from-hyve-header/5 to-hyve-accent/10 border border-hyve-accent/30 rounded-2xl p-5 md:p-6">
                 <div className="max-w-4xl mx-auto">
-                  <p className="text-sm md:text-base text-hyve-header font-medium leading-relaxed text-center mb-4">
+                  <p className="text-sm md:text-base text-hyve-header font-medium leading-relaxed text-center hyve-measure mx-auto mb-4">
                     The first platform designed to combine full-surface coverage, real-time feedback, non-invasive deployment, and multi-parameter sensing — across both controlled testing and operational environments.
                   </p>
                   <div className="flex justify-center">

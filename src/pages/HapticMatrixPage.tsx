@@ -250,21 +250,21 @@ export const HapticMatrixPage = () => {
 
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/80 leading-relaxed mb-8"
+                className="text-base md:text-lg text-hyve-text/80 leading-relaxed hyve-measure mb-8"
               >
                 The Hyve Haptic Matrix is a conformable, ultra-thin surface sensing array that integrates directly onto aerodynamic and structural surfaces to provide dense, real-time measurement of pressure, temperature, and strain.
               </motion.p>
 
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/80 leading-relaxed mb-4"
+                className="text-base md:text-lg text-hyve-text/80 leading-relaxed hyve-measure mb-4"
               >
                 It enables non-invasive deployment without drilling, structural modification, or embedded wiring — delivering full-surface insight in testing and operational environments.
               </motion.p>
 
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/80 leading-relaxed mb-8"
+                className="text-base md:text-lg text-hyve-text/80 leading-relaxed hyve-measure mb-8"
               >
                 Inspired by biological sensing, the architecture prioritises distributed measurement density to capture surface behaviour rather than isolated points.
               </motion.p>

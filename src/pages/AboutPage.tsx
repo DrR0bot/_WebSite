@@ -163,7 +163,7 @@ export const AboutPage = () => {
 
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/80 leading-relaxed max-w-4xl mx-auto mb-4"
+                className="text-base md:text-lg text-hyve-text/80 leading-relaxed hyve-measure mx-auto mb-4"
               >
                 AI systems need physical-world data at scale. Hyve Dynamics builds it: flexible,
                 high-density sensor arrays and a data platform that deliver dense, real-time
@@ -174,7 +174,7 @@ export const AboutPage = () => {
 
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/80 leading-relaxed max-w-4xl mx-auto"
+                className="text-base md:text-lg text-hyve-text/80 leading-relaxed hyve-measure mx-auto"
               >
                 Originating from aerospace research at Cranfield University, the system captures
                 pressure, temperature, and strain across complex surfaces — allowing engineers to

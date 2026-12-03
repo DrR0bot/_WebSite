@@ -131,7 +131,7 @@ export const SensorTechnologyTrends = () => {
 
               {/* Article Content */}
               <motion.div variants={itemVariants} className="prose prose-lg max-w-none">
-                <div className="space-y-8 text-hyve-text font-body leading-relaxed">
+                <div className="hyve-article space-y-8 text-hyve-text font-body leading-relaxed">
                   
                   {/* Introduction */}
                   <div className="text-xl text-hyve-text/90 font-light leading-relaxed bg-hyve-content/30 p-6 rounded-lg border-l-4 border-hyve-interactive">

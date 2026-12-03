@@ -75,6 +75,24 @@
       'calt' 1;
   }
 
+  /* Even out wrapped headings and avoid a lone last word in body copy.
+     Browsers without support ignore these and wrap as before. */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  blockquote,
+  figcaption {
+    text-wrap: pretty;
+  }
+
   /* Custom scrollbar for webkit browsers */
   ::-webkit-scrollbar {
     width: 6px;
@@ -129,6 +147,17 @@
 
   .hyve-body-text {
     @apply text-lg text-hyve-text leading-relaxed font-body;
+  }
+
+  /* Reading measure: about 75 characters a line in Poppins */
+  .hyve-measure {
+    max-width: 60ch;
+  }
+
+  /* Long-form articles: running text keeps the reading measure while
+     cards, grids and figures use the full column */
+  .hyve-article > div > :is(p, ul, ol) {
+    max-width: 60ch;
   }
 
   .hyve-ui-text {

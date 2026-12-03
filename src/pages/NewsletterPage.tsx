@@ -235,7 +235,7 @@ const NewsletterCard: React.FC<{ newsletter: Newsletter; index: number }> = ({
           </div>
         </CardHeader>
         <CardContent className="pt-0">
-          <CardDescription className="text-hyve-text/80 leading-relaxed mb-6 font-body">
+          <CardDescription className="text-hyve-text/80 leading-relaxed hyve-measure mb-6 font-body">
             {newsletter.description}
           </CardDescription>
           <div className="flex items-center gap-2">
@@ -323,7 +323,7 @@ export const NewsletterPage = () => {
 
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/80 leading-relaxed max-w-4xl mx-auto"
+                className="text-base md:text-lg text-hyve-text/80 leading-relaxed hyve-measure mx-auto"
               >
                 Discover insights from Hyve Dynamics on cutting-edge sensor technology, aerodynamic 
                 innovation, and industry trends across aerospace, automotive, energy, and robotics sectors.
