@@ -145,13 +145,13 @@ export const TechnicalCapabilities = () => {
                     key={index}
                     className="text-center p-4 bg-white/60 rounded-xl border border-hyve-content/30"
                   >
-                    <div className="text-xs text-hyve-text/60 uppercase tracking-wide mb-1">
+                    <div className="text-xs text-hyve-text/80 uppercase tracking-wide mb-1">
                       {spec.label}
                     </div>
                     <div className="text-base md:text-lg font-semibold text-hyve-header font-heading">
                       {spec.value}
                     </div>
-                    <div className="text-xs text-hyve-text/60 mt-1">
+                    <div className="text-xs text-hyve-text/80 mt-1">
                       {spec.detail}
                     </div>
                   </div>
@@ -171,10 +171,10 @@ export const TechnicalCapabilities = () => {
                       <Layers className="h-4 w-4 text-hyve-interactive" />
                     </div>
                     <div>
-                      <h4 className="text-sm font-semibold text-hyve-header">
+                      <h3 className="text-sm font-semibold text-hyve-header">
                         Conformable Substrate
-                      </h4>
-                      <p className="text-xs text-hyve-text/70 mt-1">
+                      </h3>
+                      <p className="text-xs text-hyve-text/80 mt-1">
                         Flexible high-performance polymer film that conforms
                         to complex surfaces — wing leading edges, control
                         surfaces, fuselage contours, vehicle bodies.
@@ -186,10 +186,10 @@ export const TechnicalCapabilities = () => {
                       <Cpu className="h-4 w-4 text-hyve-interactive" />
                     </div>
                     <div>
-                      <h4 className="text-sm font-semibold text-hyve-header">
+                      <h3 className="text-sm font-semibold text-hyve-header">
                         MEMS Array
-                      </h4>
-                      <p className="text-xs text-hyve-text/70 mt-1">
+                      </h3>
+                      <p className="text-xs text-hyve-text/80 mt-1">
                         High-precision electromechanical sensors. Each sensing
                         node is an individually calibrated instrument.
                       </p>
@@ -200,10 +200,10 @@ export const TechnicalCapabilities = () => {
                       <Zap className="h-4 w-4 text-hyve-interactive" />
                     </div>
                     <div>
-                      <h4 className="text-sm font-semibold text-hyve-header">
+                      <h3 className="text-sm font-semibold text-hyve-header">
                         Integrated Electronics
-                      </h4>
-                      <p className="text-xs text-hyve-text/70 mt-1">
+                      </h3>
+                      <p className="text-xs text-hyve-text/80 mt-1">
                         On-board signal conditioning and wireless/wired
                         transmission. No external amplifiers required.
                       </p>
@@ -243,7 +243,7 @@ export const TechnicalCapabilities = () => {
                         </div>
                       </div>
                       {/* Description */}
-                      <p className="text-xs text-hyve-text/70 leading-relaxed">
+                      <p className="text-xs text-hyve-text/80 leading-relaxed">
                         {item.description}
                       </p>
                     </div>
@@ -257,20 +257,20 @@ export const TechnicalCapabilities = () => {
               <h3 className="text-lg font-semibold text-hyve-header mb-4 font-heading">
                 From Discrete Instrumentation to Continuous Surface Monitoring
               </h3>
-              <p className="text-sm text-hyve-text/70 mb-4">
+              <p className="text-sm text-hyve-text/80 mb-4">
                 Traditional instrumentation samples discrete points. Continuous surface monitoring captures surface behaviour.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {/* Before Hyve */}
                 <div className="p-5 bg-hyve-text/5 border border-hyve-text/10 rounded-xl">
-                  <h4 className="text-xs font-semibold text-hyve-text/50 uppercase tracking-wide mb-3">
+                  <h4 className="text-xs font-semibold text-hyve-text/80 uppercase tracking-wide mb-3">
                     Pressure Taps / Traditional
                   </h4>
                   <ul className="space-y-2">
                     {beforeHyve.map((item, index) => (
                       <li
                         key={index}
-                        className="flex items-center text-sm text-hyve-text/60"
+                        className="flex items-center text-sm text-hyve-text/80"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-hyve-text/30 mr-3 flex-shrink-0" />
                         {item}

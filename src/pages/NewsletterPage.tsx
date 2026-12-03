@@ -122,7 +122,7 @@ const SubscribeDialog: React.FC<{
           <DialogTitle className="text-2xl font-body font-light text-hyve-header">
             Subscribe to Newsletter
           </DialogTitle>
-          <DialogDescription id="subscribe-form-desc" className="text-hyve-text/70 font-body">
+          <DialogDescription id="subscribe-form-desc" className="text-hyve-text/80 font-body">
             Get the latest insights on sensor technology, aerodynamic innovation, and industry trends
             delivered directly to your inbox.
           </DialogDescription>
@@ -223,7 +223,7 @@ const NewsletterCard: React.FC<{ newsletter: Newsletter; index: number }> = ({
           <CardTitle className="text-xl md:text-2xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive transition-colors">
             {newsletter.title}
           </CardTitle>
-          <div className="flex items-center gap-4 text-sm text-hyve-text/70 mt-2">
+          <div className="flex items-center gap-4 text-sm text-hyve-text/80 mt-2">
             <div className="flex items-center gap-1">
               <Calendar className="h-4 w-4" />
               {formattedDate}

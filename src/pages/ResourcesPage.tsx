@@ -170,7 +170,7 @@ const RequestDialog: React.FC<{
               </DialogTitle>
               <DialogDescription
                 id="request-form-description"
-                className="text-hyve-text/70 font-body"
+                className="text-hyve-text/80 font-body"
               >
                 We&apos;ve sent a personal download link for <strong>{resource?.title}</strong> to{' '}
                 <strong>{sentTo}</strong>. The link expires in 7 days. If it doesn&apos;t arrive
@@ -193,7 +193,7 @@ const RequestDialog: React.FC<{
               </DialogTitle>
               <DialogDescription
                 id="request-form-description"
-                className="text-hyve-text/70 font-body"
+                className="text-hyve-text/80 font-body"
               >
                 {resource && (
                   <>
@@ -247,7 +247,7 @@ const RequestDialog: React.FC<{
                     htmlFor="rq-company"
                     className="text-sm font-body font-medium text-hyve-text"
                   >
-                    Company <span className="text-hyve-text/50 font-normal">(optional)</span>
+                    Company <span className="text-hyve-text/80 font-normal">(optional)</span>
                   </Label>
                   <Input
                     id="rq-company"
@@ -262,7 +262,7 @@ const RequestDialog: React.FC<{
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="rq-role" className="text-sm font-body font-medium text-hyve-text">
-                    Role <span className="text-hyve-text/50 font-normal">(optional)</span>
+                    Role <span className="text-hyve-text/80 font-normal">(optional)</span>
                   </Label>
                   <Input
                     id="rq-role"
@@ -329,7 +329,7 @@ const RequestDialog: React.FC<{
                 </Label>
               </div>
 
-              <p className="text-xs text-hyve-text/60 font-body leading-relaxed">
+              <p className="text-xs text-hyve-text/80 font-body leading-relaxed">
                 We use your details to provide this document and to record who has accessed it. We
                 will not share your information with third parties.
               </p>
@@ -410,7 +410,7 @@ const ResourceCard: React.FC<{
           <CardTitle className="text-xl md:text-2xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive transition-colors">
             {resource.title}
           </CardTitle>
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-hyve-text/70 mt-2">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-hyve-text/80 mt-2">
             <span className="flex items-center gap-1">
               <FileText className="h-4 w-4" />
               PDF

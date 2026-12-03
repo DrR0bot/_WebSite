@@ -122,7 +122,7 @@ export const InvestorUpdateQ32025 = () => {
                   Q3 2025 Investor Update
                 </h1>
 
-                <div className="flex items-center gap-6 text-sm text-hyve-text/70 mb-6">
+                <div className="flex items-center gap-6 text-sm text-hyve-text/80 mb-6">
                   <div className="flex items-center gap-2">
                     <Calendar className="h-4 w-4" />
                     August 15, 2025

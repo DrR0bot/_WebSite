@@ -104,7 +104,7 @@ export const Hero = () => {
               </motion.p>
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/70 max-w-lg mb-2 font-light leading-relaxed"
+                className="text-base md:text-lg text-hyve-text/80 max-w-lg mb-2 font-light leading-relaxed"
               >
                 Conformable sensing arrays delivering high-density pressure, temperature and strain
                 data in real time &mdash; the ground-truth physical-world data current and future AI
@@ -112,7 +112,7 @@ export const Hero = () => {
               </motion.p>
               <motion.p
                 variants={itemVariants}
-                className="text-base md:text-lg text-hyve-text/70 max-w-lg mb-10 font-light leading-relaxed"
+                className="text-base md:text-lg text-hyve-text/80 max-w-lg mb-10 font-light leading-relaxed"
               >
                 Proven in Tier 1 aerospace testing. Built for every industry where surface behaviour
                 matters.
@@ -135,7 +135,7 @@ export const Hero = () => {
                 </Button>
 
                 <button
-                  className="text-sm text-hyve-text/60 hover:text-hyve-accent transition-colors duration-300 text-left pointer-events-auto"
+                  className="text-sm text-hyve-text/80 hover:text-hyve-accent transition-colors duration-300 text-left pointer-events-auto"
                   onClick={() => {
                     const trigger = document.querySelector(
                       '[data-contact-trigger]'
@@ -189,7 +189,7 @@ export const Hero = () => {
                   <span className="text-slate-700 font-semibold text-xs tracking-wide">
                     {item.title}
                   </span>
-                  <span className="text-[10px] text-slate-400 font-normal italic">
+                  <span className="text-xs text-slate-600 font-normal italic">
                     {item.subtitle}
                   </span>
                 </span>

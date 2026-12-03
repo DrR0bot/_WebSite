@@ -92,7 +92,7 @@ export const AerospacePage = () => {
           ].map((stat, index) => (
             <div key={index} className="text-center p-4 bg-hyve-content/10 rounded-xl">
               <div className="text-2xl font-bold text-hyve-header">{stat.value}</div>
-              <div className="text-xs text-hyve-text/70 mt-1">{stat.label}</div>
+              <div className="text-xs text-hyve-text/80 mt-1">{stat.label}</div>
             </div>
           ))}
         </div>
@@ -103,8 +103,8 @@ export const AerospacePage = () => {
           </h4>
           <div className="grid md:grid-cols-2 gap-6">
             <div>
-              <h5 className="text-sm font-semibold text-hyve-text/60 mb-2">Legacy Approach</h5>
-              <ul className="space-y-1 text-sm text-hyve-text/70">
+              <h5 className="text-sm font-semibold text-hyve-text/80 mb-2">Legacy Approach</h5>
+              <ul className="space-y-1 text-sm text-hyve-text/80">
                 <li>• Discrete pressure taps</li>
                 <li>• Multi-day installation</li>
                 <li>• Limited spatial resolution</li>
@@ -124,10 +124,10 @@ export const AerospacePage = () => {
         <div className="grid md:grid-cols-2 gap-6">
           <div className="p-5 bg-white/70 rounded-xl border border-hyve-content/20">
             <h4 className="text-base font-semibold text-hyve-header mb-3">CFD Correlation & Validation</h4>
-            <p className="text-sm text-hyve-text/70 mb-3">
+            <p className="text-sm text-hyve-text/80 mb-3">
               High-cost CFD campaigns still require experimental validation. Hyve provides dense, real-time surface measurement to strengthen model correlation and identify aerodynamic discrepancies earlier in the development cycle.
             </p>
-            <ul className="text-xs text-hyve-text/70 space-y-1">
+            <ul className="text-xs text-hyve-text/80 space-y-1">
               <li>• Identify correlation errors early</li>
               <li>• Reduce iteration cycles by 30–40%</li>
               <li>• Validate simulation assumptions before prototype build</li>
@@ -135,11 +135,11 @@ export const AerospacePage = () => {
           </div>
           <div className="p-5 bg-white/70 rounded-xl border border-hyve-content/20">
             <h4 className="text-base font-semibold text-hyve-header mb-3">Flight Test Instrumentation</h4>
-            <p className="text-sm text-hyve-text/70 mb-3">
+            <p className="text-sm text-hyve-text/80 mb-3">
               Hyve enables rapid deployment of surface instrumentation without drilling or structural modification, making it suitable for temporary or campaign-based flight testing.
             </p>
-            <p className="text-xs text-hyve-text/60 mb-2 font-medium">Applications include:</p>
-            <ul className="text-xs text-hyve-text/70 space-y-1">
+            <p className="text-xs text-hyve-text/80 mb-2 font-medium">Applications include:</p>
+            <ul className="text-xs text-hyve-text/80 space-y-1">
               <li>• Aircraft certification campaigns</li>
               <li>• Aerodynamic performance validation</li>
               <li>• Flutter and structural load testing</li>

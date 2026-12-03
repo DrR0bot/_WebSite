@@ -103,7 +103,7 @@ export const SensorTechnologyTrends = () => {
                   The Future of Sensor Technology: Trends Shaping 2024
                 </h1>
 
-                <div className="flex items-center gap-6 text-sm text-hyve-text/70 mb-6">
+                <div className="flex items-center gap-6 text-sm text-hyve-text/80 mb-6">
                   <div className="flex items-center gap-2">
                     <Calendar className="h-4 w-4" />
                     December 20, 2023

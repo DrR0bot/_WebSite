@@ -468,7 +468,7 @@ const SubscribeDialog: React.FC<{
           <DialogTitle className="text-2xl font-body font-light text-hyve-header">
             Subscribe to Newsletter
           </DialogTitle>
-          <DialogDescription id="subscribe-form-description" className="text-hyve-text/70 font-body">
+          <DialogDescription id="subscribe-form-description" className="text-hyve-text/80 font-body">
             Get the latest insights on sensor technology, aerodynamic innovation, and industry trends
             delivered directly to your inbox.
           </DialogDescription>
@@ -575,7 +575,7 @@ const FeaturedHero: React.FC<{ article: NewsArticle; onReadMore: (article: NewsA
         <h2 className="text-3xl md:text-4xl font-heading font-bold text-hyve-header group-hover:text-hyve-interactive transition-colors mb-3 leading-tight">
           {article.title}
         </h2>
-        <div className="flex items-center gap-4 text-sm text-hyve-text/60 mb-4">
+        <div className="flex items-center gap-4 text-sm text-hyve-text/80 mb-4">
           <div className="flex items-center gap-1.5">
             <Calendar className="h-4 w-4" />
             {formattedDate}
@@ -638,7 +638,7 @@ const NewsCard: React.FC<{ article: NewsArticle; onReadMore: (article: NewsArtic
         <h3 className="text-lg md:text-xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive transition-colors mb-2 leading-snug">
           {article.title}
         </h3>
-        <div className="flex items-center gap-3 text-xs text-hyve-text/60 mb-3">
+        <div className="flex items-center gap-3 text-xs text-hyve-text/80 mb-3">
           <div className="flex items-center gap-1">
             <Calendar className="h-3.5 w-3.5" />
             {formattedDate}
@@ -648,7 +648,7 @@ const NewsCard: React.FC<{ article: NewsArticle; onReadMore: (article: NewsArtic
             {article.readTime}
           </div>
         </div>
-        <p className="text-sm text-hyve-text/70 leading-relaxed">
+        <p className="text-sm text-hyve-text/80 leading-relaxed">
           {article.description}
         </p>
         {hasContent && (
@@ -837,7 +837,7 @@ export const NewsPage = () => {
                 className="text-center py-16"
               >
                 <Newspaper className="h-16 w-16 text-hyve-content mx-auto mb-4" />
-                <p className="text-hyve-text/70 text-lg">
+                <p className="text-hyve-text/80 text-lg">
                   No articles found in this category.
                 </p>
               </motion.div>

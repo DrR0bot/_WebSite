@@ -200,7 +200,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-base font-semibold text-hyve-header font-heading">
                       Ultra-thin
                     </div>
-                    <div className="text-[10px] text-hyve-text/70">
+                    <div className="text-xs text-hyve-text/80">
                       Conformable form factor
                     </div>
                   </div>
@@ -208,7 +208,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-base font-semibold text-hyve-header font-heading">
                       Real-time
                     </div>
-                    <div className="text-[10px] text-hyve-text/70">
+                    <div className="text-xs text-hyve-text/80">
                       High-frequency streaming
                     </div>
                   </div>
@@ -216,7 +216,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-base font-semibold text-hyve-header font-heading">
                       Calibrated
                     </div>
-                    <div className="text-[10px] text-hyve-text/70">
+                    <div className="text-xs text-hyve-text/80">
                       Lab-grade precision
                     </div>
                   </div>
@@ -274,7 +274,7 @@ export const HapticMatrixPage = () => {
                 <h3 className="text-xl font-semibold text-hyve-header mb-4">
                   Core Innovation
                 </h3>
-                <p className="text-sm text-hyve-text/70 mb-4">
+                <p className="text-sm text-hyve-text/80 mb-4">
                   Traditional surface instrumentation often requires structural penetration, embedded wiring, or complex optical systems. Hyve replaces this with a conformable, non-invasive MEMS-based sensing architecture, enabling:
                 </p>
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -316,7 +316,7 @@ export const HapticMatrixPage = () => {
                           <span className="text-sm font-medium text-hyve-header block">
                             {item.title}
                           </span>
-                          <span className="text-xs text-hyve-text/70">
+                          <span className="text-xs text-hyve-text/80">
                             {item.text}
                           </span>
                         </div>
@@ -336,7 +336,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-2xl font-bold text-hyve-header">
                       8 years
                     </div>
-                    <div className="text-xs text-hyve-text/70 mt-1">
+                    <div className="text-xs text-hyve-text/80 mt-1">
                       PhD + post-doctoral research (Cranfield University)
                     </div>
                   </div>
@@ -344,7 +344,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-2xl font-bold text-hyve-header">
                       15+ years
                     </div>
-                    <div className="text-xs text-hyve-text/70 mt-1">
+                    <div className="text-xs text-hyve-text/80 mt-1">
                       Aerospace and complex systems experience
                     </div>
                   </div>
@@ -352,7 +352,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-2xl font-bold text-hyve-header">
                       6 patents
                     </div>
-                    <div className="text-xs text-hyve-text/70 mt-1">
+                    <div className="text-xs text-hyve-text/80 mt-1">
                       Granted + filed applications
                     </div>
                   </div>
@@ -360,7 +360,7 @@ export const HapticMatrixPage = () => {
                     <div className="text-2xl font-bold text-hyve-header">
                       Validated
                     </div>
-                    <div className="text-xs text-hyve-text/70 mt-1">
+                    <div className="text-xs text-hyve-text/80 mt-1">
                       Deployed in high-performance testing environments
                     </div>
                   </div>
@@ -453,7 +453,7 @@ export const HapticMatrixPage = () => {
                             </h3>
                           </div>
 
-                          <p className="text-sm text-hyve-text/70 mb-6 flex-grow">
+                          <p className="text-sm text-hyve-text/80 mb-6 flex-grow">
                             {item.desc}
                           </p>
 

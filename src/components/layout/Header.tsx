@@ -155,7 +155,7 @@ const ContactForm = () => {
           <DialogTitle className="text-2xl font-body font-light text-hyve-header">
             Book a Demo
           </DialogTitle>
-          <DialogDescription id="contact-form-description" className="text-hyve-text/70 font-body">
+          <DialogDescription id="contact-form-description" className="text-hyve-text/80 font-body">
             <strong>See the Haptic Matrix in action.</strong> <br /> <br /> Whether you have a specific application in mind or are
             simply exploring what&apos;s possible, we&apos;d love to show you what real-time,
             high-density sensing can do for your industry.
@@ -369,7 +369,7 @@ const DesktopNavigation = () => (
                         </div>
                         <div className="text-sm font-medium leading-none">{item.name}</div>
                       </div>
-                      <p className="line-clamp-2 text-xs leading-snug text-hyve-text/70 group-hover:text-hyve-text-dark/70">
+                      <p className="line-clamp-2 text-xs leading-snug text-hyve-text/80 group-hover:text-hyve-text-dark/70">
                         {item.description}
                       </p>
                     </NavLink>
@@ -416,7 +416,7 @@ const DesktopNavigation = () => (
                         </div>
                         <div className="text-sm font-medium leading-none">{item.name}</div>
                       </div>
-                      <p className="line-clamp-2 text-xs leading-snug text-hyve-text/70 group-hover:text-hyve-text-dark/70">
+                      <p className="line-clamp-2 text-xs leading-snug text-hyve-text/80 group-hover:text-hyve-text-dark/70">
                         {item.description}
                       </p>
                     </NavLink>

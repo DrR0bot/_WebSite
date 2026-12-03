@@ -801,7 +801,7 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
             <span className="callout-title text-slate-700 font-semibold text-xs tracking-wide block">
               10×10 SENSOR MATRIX
             </span>
-            <span className="callout-subtitle text-[10px] text-slate-400 font-normal italic">
+            <span className="callout-subtitle text-[11px] text-slate-600 font-normal italic">
               High-density tactile array
             </span>
           </div>
@@ -813,7 +813,7 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
             <span className="callout-title text-slate-700 font-semibold text-xs tracking-wide block">
               FLEXIBLE SUBSTRATE
             </span>
-            <span className="callout-subtitle text-[10px] text-slate-400 font-normal italic">
+            <span className="callout-subtitle text-[11px] text-slate-600 font-normal italic">
               Conformable sensing surface
             </span>
           </div>
@@ -825,7 +825,7 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
             <span className="callout-title text-slate-700 font-semibold text-xs tracking-wide block">
               MEMS ARRAY
             </span>
-            <span className="callout-subtitle text-[10px] text-slate-400 font-normal italic">
+            <span className="callout-subtitle text-[11px] text-slate-600 font-normal italic">
               Custom sensing elements
             </span>
           </div>
@@ -837,7 +837,7 @@ export const HapticMatrixAnimation: React.FC<HapticMatrixAnimationProps> = ({ cl
             <span className="callout-title text-slate-700 font-semibold text-xs tracking-wide block">
               REAL-TIME ACQUISITION
             </span>
-            <span className="callout-subtitle text-[10px] text-slate-400 font-normal italic">
+            <span className="callout-subtitle text-[11px] text-slate-600 font-normal italic">
               1kHz sampling rate
             </span>
           </div>

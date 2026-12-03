@@ -93,7 +93,7 @@ export const AutomotivePage = () => {
           ].map((item, index) => (
             <div key={index} className="p-4 bg-hyve-content/10 rounded-xl">
               <h4 className="text-sm font-semibold text-hyve-header mb-2">{item.title}</h4>
-              <p className="text-xs text-hyve-text/70">{item.desc}</p>
+              <p className="text-xs text-hyve-text/80">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -102,12 +102,12 @@ export const AutomotivePage = () => {
           <h4 className="text-lg font-semibold text-hyve-header mb-3">
             Regulation Cycle Development Advantage
           </h4>
-          <p className="text-sm text-hyve-text/70 mb-4">
+          <p className="text-sm text-hyve-text/80 mb-4">
             Major regulation changes across motorsport categories trigger rapid aerodynamic development cycles. Faster iteration between CFD, wind tunnel testing, and track validation creates measurable performance advantage.
           </p>
           <div className="text-center">
             <div className="text-2xl font-bold text-hyve-header">£14M+ potential performance value</div>
-            <div className="text-xs text-hyve-text/70">Estimated impact from aerodynamic performance gains across regulation cycles.</div>
+            <div className="text-xs text-hyve-text/80">Estimated impact from aerodynamic performance gains across regulation cycles.</div>
           </div>
         </div>
       </div>
@@ -126,34 +126,34 @@ export const AutomotivePage = () => {
         <div className="grid md:grid-cols-3 gap-6">
           <div className="p-5 bg-hyve-content/10 rounded-xl">
             <h4 className="text-base font-semibold text-hyve-header mb-3">EV Range Optimisation</h4>
-            <p className="text-sm text-hyve-text/70 mb-3">
+            <p className="text-sm text-hyve-text/80 mb-3">
               Aerodynamic drag directly affects vehicle range. Continuous pressure mapping identifies drag sources across mirrors, pillars, underbody, and cooling systems.
             </p>
             <div className="text-center p-3 bg-white/70 rounded-lg">
               <div className="text-lg font-bold text-hyve-header">2-5% drag reduction</div>
-              <div className="text-xs text-hyve-text/70">= 10-25 miles additional range</div>
+              <div className="text-xs text-hyve-text/80">= 10-25 miles additional range</div>
             </div>
           </div>
 
           <div className="p-5 bg-hyve-content/10 rounded-xl">
             <h4 className="text-base font-semibold text-hyve-header mb-3">Thermal Management</h4>
-            <p className="text-sm text-hyve-text/70 mb-3">
+            <p className="text-sm text-hyve-text/80 mb-3">
               Battery cooling, motor thermal limits, and cabin HVAC efficiency require detailed airflow understanding. Hyve enables simultaneous pressure and temperature mapping across thermal systems.
             </p>
             <div className="text-center p-3 bg-white/70 rounded-lg">
               <div className="text-lg font-bold text-hyve-header">Optimised airflow</div>
-              <div className="text-xs text-hyve-text/70">Without weight penalty</div>
+              <div className="text-xs text-hyve-text/80">Without weight penalty</div>
             </div>
           </div>
 
           <div className="p-5 bg-hyve-content/10 rounded-xl">
             <h4 className="text-base font-semibold text-hyve-header mb-3">High-Speed Stability</h4>
-            <p className="text-sm text-hyve-text/70 mb-3">
+            <p className="text-sm text-hyve-text/80 mb-3">
               Quantified lift and downforce distribution at speed. Identify flow separation zones and instability across bodywork and aerodynamic devices.
             </p>
             <div className="text-center p-3 bg-white/70 rounded-lg">
               <div className="text-lg font-bold text-hyve-header">Improved safety</div>
-              <div className="text-xs text-hyve-text/70">Reduced warranty claims</div>
+              <div className="text-xs text-hyve-text/80">Reduced warranty claims</div>
             </div>
           </div>
         </div>

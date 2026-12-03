@@ -130,7 +130,7 @@ export const Industries = () => {
                           </h3>
 
                           {/* Description - Show on larger screens */}
-                          <p className="hidden sm:block text-sm text-hyve-text/70 leading-relaxed mb-3 flex-grow">
+                          <p className="hidden sm:block text-sm text-hyve-text/80 leading-relaxed mb-3 flex-grow">
                             {industry.description}
                           </p>
 

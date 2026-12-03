@@ -130,7 +130,7 @@ export const AerodynamicInnovation2024 = () => {
                   Aerodynamic Innovation: 2024 Industry Outlook
                 </h1>
 
-                <div className="flex items-center gap-6 text-sm text-hyve-text/70 mb-6">
+                <div className="flex items-center gap-6 text-sm text-hyve-text/80 mb-6">
                   <div className="flex items-center gap-2">
                     <Calendar className="h-4 w-4" />
                     January 15, 2024

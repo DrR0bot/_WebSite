@@ -94,7 +94,7 @@ export const ArticleDrawer: React.FC<ArticleDrawerProps> = ({ article, open, onC
               {article.title}
             </SheetTitle>
 
-            <div className="flex items-center gap-4 text-sm text-hyve-text/60 mt-3">
+            <div className="flex items-center gap-4 text-sm text-hyve-text/80 mt-3">
               <div className="flex items-center gap-1.5">
                 <Calendar className="h-3.5 w-3.5" />
                 {formattedDate}
@@ -139,7 +139,7 @@ export const ArticleDrawer: React.FC<ArticleDrawerProps> = ({ article, open, onC
                     loading="lazy"
                   />
                   {img.caption && (
-                    <figcaption className="text-xs text-hyve-text/60 mt-2 italic">
+                    <figcaption className="text-xs text-hyve-text/80 mt-2 italic">
                       {img.caption}
                     </figcaption>
                   )}
@@ -150,7 +150,7 @@ export const ArticleDrawer: React.FC<ArticleDrawerProps> = ({ article, open, onC
 
           {article.externalLinks && article.externalLinks.length > 0 && (
             <div className="border-t border-hyve-content/20 pt-6">
-              <h4 className="text-xs font-semibold text-hyve-text/50 uppercase tracking-wide mb-3">
+              <h4 className="text-xs font-semibold text-hyve-text/80 uppercase tracking-wide mb-3">
                 Related Links
               </h4>
               <div className="space-y-2">
