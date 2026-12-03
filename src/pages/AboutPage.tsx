@@ -239,7 +239,7 @@ export const AboutPage = () => {
                   <h3 className="text-base font-semibold text-hyve-header mb-2">
                     Academic Foundation
                   </h3>
-                  <p className="text-xs text-hyve-text/80">
+                  <p className="text-xs text-hyve-text/90">
                     6 years of doctoral and postdoctoral research at Cranfield University focused
                     on advanced sensing architectures for aerodynamic measurement and structural
                     monitoring.
@@ -249,7 +249,7 @@ export const AboutPage = () => {
                   <h3 className="text-base font-semibold text-hyve-header mb-2">
                     Intellectual Property
                   </h3>
-                  <p className="text-xs text-hyve-text/80">
+                  <p className="text-xs text-hyve-text/90">
                     Patent applications covering flexible sensing arrays, high-density measurement
                     architectures, and real-time surface data acquisition.
                   </p>
@@ -258,7 +258,7 @@ export const AboutPage = () => {
                   <h3 className="text-base font-semibold text-hyve-header mb-2">
                     Engineering Development
                   </h3>
-                  <p className="text-xs text-hyve-text/80">
+                  <p className="text-xs text-hyve-text/90">
                     Laboratory and wind tunnel testing programmes validating sensing performance,
                     durability, and integration across aerodynamic surfaces.
                   </p>

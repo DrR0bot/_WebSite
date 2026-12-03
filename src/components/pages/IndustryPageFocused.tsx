@@ -148,7 +148,7 @@ export const IndustryPageFocused: React.FC<IndustryPageProps & { children?: Reac
             >
               <div className="grid lg:grid-cols-2 h-full">
                 {/* Left Side - Animation on top, content below */}
-                <div className="p-8 lg:p-12 flex flex-col">
+                <div className="min-w-0 p-8 lg:p-12 flex flex-col">
                   {/* Back Button */}
                   <motion.div variants={itemVariants} className="mb-6">
                     <Link
@@ -268,7 +268,7 @@ export const IndustryPageFocused: React.FC<IndustryPageProps & { children?: Reac
                 </div>
 
                 {/* Right Side - Features */}
-                <div className="bg-gradient-to-br from-hyve-content/30 to-hyve-accent/10 p-8 lg:p-12">
+                <div className="min-w-0 bg-gradient-to-br from-hyve-content/30 to-hyve-accent/10 p-8 lg:p-12">
                   <motion.div variants={itemVariants}>
                     <h2 className="text-2xl md:text-3xl font-bold text-hyve-header mb-8 font-heading">
                       {industry.featuresHeading || 'Key Features & Benefits'}
@@ -288,7 +288,7 @@ export const IndustryPageFocused: React.FC<IndustryPageProps & { children?: Reac
                             <h3 className="text-lg font-semibold text-hyve-header mb-2">
                               {feature.title}
                             </h3>
-                            <p className="text-sm md:text-base text-hyve-text/80 leading-relaxed">
+                            <p className="text-sm md:text-base text-hyve-text/90 leading-relaxed">
                               {feature.description}
                             </p>
                           </div>
