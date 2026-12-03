@@ -516,7 +516,7 @@ const SubscribeDialog: React.FC<{
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="flex-1 bg-hyve-interactive hover:bg-hyve-interactive-dark text-white font-body"
+              className="flex-1 bg-hyve-interactive-deep hover:bg-hyve-interactive-deeper text-white font-body"
             >
               {isSubmitting ? (
                 <span className="flex items-center gap-2">
@@ -564,7 +564,7 @@ const FeaturedHero: React.FC<{ article: NewsArticle; onReadMore: (article: NewsA
             <Badge variant="secondary" className={getCategoryColor(article.category)}>
               {article.categoryLabel}
             </Badge>
-            <Badge className="bg-hyve-interactive text-white">Featured</Badge>
+            <Badge className="bg-hyve-interactive-deep text-white">Featured</Badge>
           </div>
           <ShareButtons
             url={`/insights/news#${article.id}`}
@@ -572,7 +572,7 @@ const FeaturedHero: React.FC<{ article: NewsArticle; onReadMore: (article: NewsA
             description={article.description}
           />
         </div>
-        <h2 className="text-3xl md:text-4xl font-heading font-bold text-hyve-header group-hover:text-hyve-interactive transition-colors mb-3 leading-tight">
+        <h2 className="text-3xl md:text-4xl font-heading font-bold text-hyve-header group-hover:text-hyve-interactive-deep transition-colors mb-3 leading-tight">
           {article.title}
         </h2>
         <div className="flex items-center gap-4 text-sm text-hyve-text/80 mb-4">
@@ -589,7 +589,7 @@ const FeaturedHero: React.FC<{ article: NewsArticle; onReadMore: (article: NewsA
           {article.description}
         </p>
         {hasContent && (
-          <div className="flex items-center text-hyve-interactive font-medium text-sm mt-4 group-hover:gap-2 transition-all">
+          <div className="flex items-center text-hyve-interactive-deep font-medium text-sm mt-4 group-hover:gap-2 transition-all">
             Read full article
             <ArrowRight className="h-4 w-4 ml-1 group-hover:translate-x-1 transition-transform" />
           </div>
@@ -635,7 +635,7 @@ const NewsCard: React.FC<{ article: NewsArticle; onReadMore: (article: NewsArtic
             description={article.description}
           />
         </div>
-        <h3 className="text-lg md:text-xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive transition-colors mb-2 leading-snug">
+        <h3 className="text-lg md:text-xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive-deep transition-colors mb-2 leading-snug">
           {article.title}
         </h3>
         <div className="flex items-center gap-3 text-xs text-hyve-text/80 mb-3">
@@ -652,7 +652,7 @@ const NewsCard: React.FC<{ article: NewsArticle; onReadMore: (article: NewsArtic
           {article.description}
         </p>
         {hasContent && (
-          <div className="flex items-center text-hyve-interactive font-medium text-xs mt-3 group-hover:gap-1.5 transition-all">
+          <div className="flex items-center text-hyve-interactive-deep font-medium text-xs mt-3 group-hover:gap-1.5 transition-all">
             Read more
             <ArrowRight className="h-3.5 w-3.5 ml-1 group-hover:translate-x-1 transition-transform" />
           </div>
@@ -722,7 +722,7 @@ export const NewsPage = () => {
             >
               <Link
                 to="/"
-                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive transition-colors font-body"
+                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive-deep transition-colors font-body"
               >
                 <ArrowLeft className="h-4 w-4" />
                 Back to Home
@@ -784,8 +784,8 @@ export const NewsPage = () => {
                       className={cn(
                         'flex items-center gap-2 transition-all',
                         activeFilter === filter.id
-                          ? 'bg-hyve-interactive text-white hover:bg-hyve-interactive-dark'
-                          : 'border-hyve-content text-hyve-text hover:border-hyve-interactive hover:text-hyve-interactive'
+                          ? 'bg-hyve-interactive-deep text-white hover:bg-hyve-interactive-deeper'
+                          : 'border-hyve-content text-hyve-text hover:border-hyve-interactive hover:text-hyve-interactive-deep'
                       )}
                       onClick={() => setActiveFilter(filter.id)}
                     >
@@ -868,14 +868,14 @@ export const NewsPage = () => {
                   <Link to="/insights/newsletter">
                     <Button
                       variant="outline"
-                      className="border-hyve-interactive text-hyve-interactive hover:bg-hyve-interactive hover:text-white"
+                      className="border-hyve-interactive text-hyve-interactive-deep hover:bg-hyve-interactive-deep hover:text-white"
                     >
                       <Newspaper className="h-4 w-4 mr-2" />
                       View Newsletters
                     </Button>
                   </Link>
                   <Button
-                    className="bg-hyve-interactive hover:bg-hyve-interactive-dark text-white"
+                    className="bg-hyve-interactive-deep hover:bg-hyve-interactive-deeper text-white"
                     onClick={() => setSubscribeOpen(true)}
                   >
                     <Rss className="h-4 w-4 mr-2" />

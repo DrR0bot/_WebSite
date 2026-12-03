@@ -127,7 +127,7 @@ export const AboutPage = () => {
             >
               <Link
                 to="/"
-                className="inline-flex items-center px-3 py-2 text-sm font-medium text-hyve-text hover:text-hyve-accent transition-colors group cursor-pointer pointer-events-auto"
+                className="inline-flex items-center px-3 py-2 text-sm font-medium text-hyve-text hover:text-hyve-interactive-deep transition-colors group cursor-pointer pointer-events-auto"
                 style={{ position: 'relative', zIndex: 50 }}
               >
                 <ArrowLeft className="mr-2 h-4 w-4 transition-transform group-hover:-translate-x-1" />

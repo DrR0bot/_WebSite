@@ -98,7 +98,7 @@ export const Hero = () => {
                   see the same positioning regardless of how they read the page. */}
               <motion.p
                 variants={itemVariants}
-                className="text-sm md:text-base text-hyve-accent max-w-lg mb-4 font-medium tracking-wide uppercase"
+                className="text-sm md:text-base text-hyve-interactive-deep max-w-lg mb-4 font-medium tracking-wide uppercase"
               >
                 The physical data layer for AI
               </motion.p>
@@ -135,7 +135,7 @@ export const Hero = () => {
                 </Button>
 
                 <button
-                  className="text-sm text-hyve-text/80 hover:text-hyve-accent transition-colors duration-300 text-left pointer-events-auto"
+                  className="text-sm text-hyve-text/80 hover:text-hyve-interactive-deep transition-colors duration-300 text-left pointer-events-auto"
                   onClick={() => {
                     const trigger = document.querySelector(
                       '[data-contact-trigger]'

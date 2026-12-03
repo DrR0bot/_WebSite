@@ -407,7 +407,7 @@ const ResourceCard: React.FC<{
               )}
             </div>
           </div>
-          <CardTitle className="text-xl md:text-2xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive transition-colors">
+          <CardTitle className="text-xl md:text-2xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive-deep transition-colors">
             {resource.title}
           </CardTitle>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-hyve-text/80 mt-2">
@@ -426,7 +426,7 @@ const ResourceCard: React.FC<{
           <div className="flex flex-wrap items-center gap-2">
             <Button
               variant="outline"
-              className="grow basis-48 h-11 border-hyve-accent text-hyve-text hover:bg-hyve-interactive hover:text-white active:bg-hyve-interactive-dark transition-colors duration-200 group-hover:border-hyve-interactive group-hover:text-hyve-interactive"
+              className="grow basis-48 h-11 border-hyve-accent text-hyve-text hover:bg-hyve-interactive-deep hover:text-white active:bg-hyve-interactive-deeper transition-colors duration-200 group-hover:border-hyve-interactive group-hover:text-hyve-interactive-deep"
               onClick={() => onRequest(resource)}
             >
               {isConfidential ? (
@@ -498,7 +498,7 @@ export const ResourcesPage = () => {
             >
               <Link
                 to="/"
-                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive transition-colors font-body"
+                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive-deep transition-colors font-body"
               >
                 <ArrowLeft className="h-4 w-4" />
                 Back to Home

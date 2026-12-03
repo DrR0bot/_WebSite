@@ -111,7 +111,7 @@ export const AerospacePage = () => {
               </ul>
             </div>
             <div>
-              <h5 className="text-sm font-semibold text-hyve-interactive mb-2">With Hyve</h5>
+              <h5 className="text-sm font-semibold text-hyve-interactive-deep mb-2">With Hyve</h5>
               <ul className="space-y-1 text-sm text-hyve-header font-medium">
                 <li>• High-density sensing across each wing section</li>
                 <li>• Rapid, non-invasive deployment</li>

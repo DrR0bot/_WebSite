@@ -135,7 +135,7 @@ export const Industries = () => {
                           </p>
 
                           {/* Learn More - Compact */}
-                          <div className="flex items-center text-hyve-interactive text-sm font-medium group-hover:text-hyve-interactive-dark transition-colors mt-auto">
+                          <div className="flex items-center text-hyve-interactive-deep text-sm font-medium group-hover:text-hyve-interactive-deeper transition-colors mt-auto">
                             <span>Explore</span>
                             <ArrowRight className="ml-1 h-3 w-3 transition-transform group-hover:translate-x-1" />
                           </div>

@@ -126,7 +126,7 @@ export const TechnicalCapabilities = () => {
           <div className="relative z-10 px-8 py-8 lg:px-12 lg:py-10">
             {/* Section Header */}
             <motion.div variants={itemVariants} className="text-center mb-8">
-              <p className="text-xs md:text-sm font-semibold text-hyve-interactive uppercase tracking-[0.2em] mb-3">
+              <p className="text-xs md:text-sm font-semibold text-hyve-interactive-deep uppercase tracking-[0.2em] mb-3">
                 The Physical Data Layer
               </p>
               <h2 className="text-3xl md:text-4xl font-bold text-hyve-header mb-4 font-heading">
@@ -237,7 +237,7 @@ export const TechnicalCapabilities = () => {
                           <h4 className="text-sm font-semibold text-hyve-header font-heading leading-tight">
                             {item.title}
                           </h4>
-                          <span className="text-xs font-medium text-hyve-interactive font-mono">
+                          <span className="text-xs font-medium text-hyve-interactive-deep font-mono">
                             {item.spec}
                           </span>
                         </div>
@@ -281,7 +281,7 @@ export const TechnicalCapabilities = () => {
 
                 {/* With Hyve */}
                 <div className="p-5 bg-gradient-to-br from-hyve-interactive/10 to-hyve-accent/10 border border-hyve-accent/30 rounded-xl">
-                  <h4 className="text-xs font-semibold text-hyve-interactive uppercase tracking-wide mb-3">
+                  <h4 className="text-xs font-semibold text-hyve-interactive-deep uppercase tracking-wide mb-3">
                     Hyve Surface Monitoring Platform
                   </h4>
                   <ul className="space-y-2">
@@ -309,7 +309,7 @@ export const TechnicalCapabilities = () => {
                   <div className="flex justify-center">
                     <Link
                       to="/haptic-matrix"
-                      className="inline-flex items-center text-sm font-medium text-hyve-interactive hover:text-hyve-interactive-dark transition-colors group"
+                      className="inline-flex items-center text-sm font-medium text-hyve-interactive-deep hover:text-hyve-interactive-deeper transition-colors group"
                     >
                       Full Technical Specifications
                       <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />

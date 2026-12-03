@@ -107,7 +107,7 @@ export const AerodynamicInnovation2024 = () => {
             >
               <Link
                 to="/insights/newsletter"
-                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive transition-colors font-body"
+                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive-deep transition-colors font-body"
               >
                 <ArrowLeft className="h-4 w-4" />
                 Back to Newsletter Archive
@@ -150,7 +150,7 @@ export const AerodynamicInnovation2024 = () => {
                   <Button 
                     variant="outline" 
                     size="sm" 
-                    className="border-hyve-accent text-hyve-text hover:bg-hyve-accent hover:text-white"
+                    className="border-hyve-accent text-hyve-text hover:bg-hyve-interactive-deep hover:text-white"
                     onClick={handleDownloadPDF}
                     disabled={isGeneratingPDF}
                   >
@@ -329,11 +329,11 @@ export const AerodynamicInnovation2024 = () => {
                   <CardContent>
                     <div className="flex gap-3 justify-center">
                       <Link to="/insights/newsletter">
-                        <Button variant="outline" className="border-hyve-accent text-hyve-text hover:bg-hyve-accent hover:text-white">
+                        <Button variant="outline" className="border-hyve-accent text-hyve-text hover:bg-hyve-interactive-deep hover:text-white">
                           View More Newsletters
                         </Button>
                       </Link>
-                      <Button className="bg-hyve-interactive hover:bg-hyve-interactive-dark text-white">
+                      <Button className="bg-hyve-interactive-deep hover:bg-hyve-interactive-deeper text-white">
                         Subscribe Now
                       </Button>
                     </div>

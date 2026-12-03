@@ -80,7 +80,7 @@ export const SensorTechnologyTrends = () => {
             >
               <Link
                 to="/insights/newsletter"
-                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive transition-colors font-body"
+                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive-deep transition-colors font-body"
               >
                 <ArrowLeft className="h-4 w-4" />
                 Back to Newsletter Archive
@@ -120,7 +120,7 @@ export const SensorTechnologyTrends = () => {
                     title="The Future of Sensor Technology: Trends Shaping 2024"
                     description="Explore cutting-edge developments in ultra-thin sensor technology and IoT integration."
                   />
-                  <Button variant="outline" size="sm" className="border-hyve-accent text-hyve-text hover:bg-hyve-accent hover:text-white">
+                  <Button variant="outline" size="sm" className="border-hyve-accent text-hyve-text hover:bg-hyve-interactive-deep hover:text-white">
                     <Download className="h-4 w-4 mr-2" />
                     Download PDF
                   </Button>
@@ -349,12 +349,12 @@ export const SensorTechnologyTrends = () => {
                   <CardContent>
                     <div className="flex gap-3 justify-center">
                       <Link to="/haptic-matrix">
-                        <Button variant="outline" className="border-hyve-accent text-hyve-text hover:bg-hyve-accent hover:text-white">
+                        <Button variant="outline" className="border-hyve-accent text-hyve-text hover:bg-hyve-interactive-deep hover:text-white">
                           Haptic Matrix Technology
                         </Button>
                       </Link>
                       <Button
-                        className="bg-hyve-interactive hover:bg-hyve-interactive-dark text-white"
+                        className="bg-hyve-interactive-deep hover:bg-hyve-interactive-deeper text-white"
                         onClick={() => {
                           const contactButton = document.querySelector(
                             '[data-contact-trigger]'

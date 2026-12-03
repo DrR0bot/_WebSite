@@ -170,7 +170,7 @@ const SubscribeDialog: React.FC<{
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="flex-1 bg-hyve-interactive hover:bg-hyve-interactive-dark text-white font-body"
+              className="flex-1 bg-hyve-interactive-deep hover:bg-hyve-interactive-deeper text-white font-body"
             >
               {isSubmitting ? (
                 <span className="flex items-center gap-2">
@@ -215,12 +215,12 @@ const NewsletterCard: React.FC<{ newsletter: Newsletter; index: number }> = ({
               {newsletter.category}
             </Badge>
             {newsletter.featured && (
-              <Badge className="bg-hyve-interactive text-white">
+              <Badge className="bg-hyve-interactive-deep text-white">
                 Featured
               </Badge>
             )}
           </div>
-          <CardTitle className="text-xl md:text-2xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive transition-colors">
+          <CardTitle className="text-xl md:text-2xl font-heading font-semibold text-hyve-header group-hover:text-hyve-interactive-deep transition-colors">
             {newsletter.title}
           </CardTitle>
           <div className="flex items-center gap-4 text-sm text-hyve-text/80 mt-2">
@@ -242,7 +242,7 @@ const NewsletterCard: React.FC<{ newsletter: Newsletter; index: number }> = ({
             <Link to={newsletter.href} className="flex-1">
               <Button 
                 variant="outline" 
-                className="w-full border-hyve-accent text-hyve-text hover:bg-hyve-interactive hover:text-white transition-all duration-200 group-hover:border-hyve-interactive group-hover:text-hyve-interactive"
+                className="w-full border-hyve-accent text-hyve-text hover:bg-hyve-interactive-deep hover:text-white transition-all duration-200 group-hover:border-hyve-interactive group-hover:text-hyve-interactive-deep"
               >
                 <FileText className="h-4 w-4 mr-2" />
                 Read Newsletter
@@ -288,7 +288,7 @@ export const NewsletterPage = () => {
             >
               <Link
                 to="/"
-                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive transition-colors font-body"
+                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive-deep transition-colors font-body"
               >
                 <ArrowLeft className="h-4 w-4" />
                 Back to Home
@@ -374,7 +374,7 @@ export const NewsletterPage = () => {
                 </CardHeader>
                 <CardContent>
                   <Button
-                    className="bg-hyve-interactive hover:bg-hyve-interactive-dark text-white"
+                    className="bg-hyve-interactive-deep hover:bg-hyve-interactive-deeper text-white"
                     onClick={() => setSubscribeOpen(true)}
                   >
                     <Users className="h-4 w-4 mr-2" />

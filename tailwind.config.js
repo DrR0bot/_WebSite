@@ -39,6 +39,10 @@ export default {
           interactive: "#65a3b2", // #65a3b2
           "interactive-dark": "#028396", // #028396
           "interactive-light": "#02c1de", // #02c1de
+          // Deep teal: the brand hue darkened for text and for fills behind white
+          // text. 5.5:1 on white, 4.9:1 on the page background.
+          "interactive-deep": "#3E707C",
+          "interactive-deeper": "#325B65", // hover and active state of the above
           
           // Text/Interactive (Charcoal) - Body text, links, buttons
           text: "#3D4657",

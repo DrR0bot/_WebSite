@@ -63,7 +63,7 @@ export const ShareButtons: React.FC<ShareButtonsProps> = ({
       <Button
         variant="ghost"
         size="icon"
-        className={cn(btnSize, 'text-hyve-text/50 hover:text-[#0A66C2] hover:bg-[#0A66C2]/10')}
+        className={cn(btnSize, 'text-hyve-text/70 hover:text-[#0A66C2] hover:bg-[#0A66C2]/10')}
         onClick={handleLinkedIn}
         title="Share on LinkedIn"
       >
@@ -72,7 +72,7 @@ export const ShareButtons: React.FC<ShareButtonsProps> = ({
       <Button
         variant="ghost"
         size="icon"
-        className={cn(btnSize, 'text-hyve-text/50 hover:text-black hover:bg-black/10')}
+        className={cn(btnSize, 'text-hyve-text/70 hover:text-black hover:bg-black/10')}
         onClick={handleTwitter}
         title="Share on X"
       >
@@ -81,7 +81,7 @@ export const ShareButtons: React.FC<ShareButtonsProps> = ({
       <Button
         variant="ghost"
         size="icon"
-        className={cn(btnSize, 'text-hyve-text/50 hover:text-hyve-interactive hover:bg-hyve-interactive/10')}
+        className={cn(btnSize, 'text-hyve-text/70 hover:text-hyve-interactive-deep hover:bg-hyve-interactive/10')}
         onClick={handleCopy}
         title="Copy link"
       >

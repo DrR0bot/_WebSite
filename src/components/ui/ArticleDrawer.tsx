@@ -160,7 +160,7 @@ export const ArticleDrawer: React.FC<ArticleDrawerProps> = ({ article, open, onC
                     href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-sm text-hyve-interactive hover:text-hyve-interactive-dark transition-colors group"
+                    className="flex items-center gap-2 text-sm text-hyve-interactive-deep hover:text-hyve-interactive-deeper transition-colors group"
                   >
                     <ExternalLink className="h-3.5 w-3.5 flex-shrink-0" />
                     <span className="group-hover:underline">{link.label}</span>

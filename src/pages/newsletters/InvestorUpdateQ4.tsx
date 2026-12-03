@@ -74,7 +74,7 @@ export const InvestorUpdateAugust2025 = () => {
             >
               <Link
                 to="/"
-                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive transition-colors font-body"
+                className="inline-flex items-center gap-2 text-hyve-text hover:text-hyve-interactive-deep transition-colors font-body"
               >
                 <ArrowLeft className="h-4 w-4" />
                 Back to Home
@@ -109,11 +109,11 @@ export const InvestorUpdateAugust2025 = () => {
                 </div>
 
                 <div className="flex gap-3">
-                  <Button variant="outline" size="sm" className="border-hyve-accent text-hyve-text hover:bg-hyve-accent hover:text-white">
+                  <Button variant="outline" size="sm" className="border-hyve-accent text-hyve-text hover:bg-hyve-interactive-deep hover:text-white">
                     <Share2 className="h-4 w-4 mr-2" />
                     Share (Authorized Only)
                   </Button>
-                  <Button variant="outline" size="sm" className="border-hyve-accent text-hyve-text hover:bg-hyve-accent hover:text-white">
+                  <Button variant="outline" size="sm" className="border-hyve-accent text-hyve-text hover:bg-hyve-interactive-deep hover:text-white">
                     <Download className="h-4 w-4 mr-2" />
                     Download PDF
                   </Button>
@@ -407,10 +407,10 @@ export const InvestorUpdateAugust2025 = () => {
                   </CardHeader>
                   <CardContent>
                     <div className="flex gap-3 justify-center">
-                      <Button variant="outline" className="border-hyve-accent text-hyve-text hover:bg-hyve-accent hover:text-white">
+                      <Button variant="outline" className="border-hyve-accent text-hyve-text hover:bg-hyve-interactive-deep hover:text-white">
                         Previous Updates
                       </Button>
-                      <Button className="bg-hyve-interactive hover:bg-hyve-interactive-dark text-white">
+                      <Button className="bg-hyve-interactive-deep hover:bg-hyve-interactive-deeper text-white">
                         Contact IR Team
                       </Button>
                     </div>
